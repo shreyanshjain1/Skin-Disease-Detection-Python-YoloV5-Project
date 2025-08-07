@@ -1,0 +1,26 @@
+<annotation>
+	<folder>PsoriasisDark</folder>
+	<filename>PS (36).jpg</filename>
+	<path>C:\Users\megsa\Downloads\PsoriasisDark\PS (36).jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>360</width>
+		<height>360</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Psoriasis</name>
+		<pose>Unspecified</pose>
+		<truncated>1</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>61</xmin>
+			<ymin>2</ymin>
+			<xmax>347</xmax>
+			<ymax>360</ymax>
+		</bndbox>
+	</object>
+</annotation>

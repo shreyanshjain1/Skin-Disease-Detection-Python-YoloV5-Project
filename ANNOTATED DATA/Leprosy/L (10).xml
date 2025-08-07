@@ -1,0 +1,38 @@
+<annotation>
+	<folder>Leprosy</folder>
+	<filename>L (10).jpg</filename>
+	<path>E:\DATA\folder1\Dataset\Leprosy\L (10).jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>459</width>
+		<height>445</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Leprosy</name>
+		<pose>Unspecified</pose>
+		<truncated>1</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>1</xmin>
+			<ymin>73</ymin>
+			<xmax>459</xmax>
+			<ymax>344</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>\</name>
+		<pose>Unspecified</pose>
+		<truncated>1</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>131</xmin>
+			<ymin>353</ymin>
+			<xmax>459</xmax>
+			<ymax>445</ymax>
+		</bndbox>
+	</object>
+</annotation>

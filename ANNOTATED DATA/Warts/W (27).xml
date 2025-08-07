@@ -1,0 +1,14 @@
+<annotation>
+	<folder>Warts</folder>
+	<filename>W (27).jpg</filename>
+	<path>C:\Users\Matt\Documents\LabelImg\Warts\W (27).jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>300</width>
+		<height>300</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+</annotation>

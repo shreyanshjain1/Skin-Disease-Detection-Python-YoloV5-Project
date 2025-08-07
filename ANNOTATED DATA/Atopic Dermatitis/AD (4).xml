@@ -1,0 +1,38 @@
+<annotation>
+	<folder>Atopic Dermatitis</folder>
+	<filename>AD (4).jpg</filename>
+	<path>C:\Users\megsa\Downloads\Atopic Dermatitis\AD (4).jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>360</width>
+		<height>360</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>AtopicDermatitis</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>41</xmin>
+			<ymin>85</ymin>
+			<xmax>269</xmax>
+			<ymax>278</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>AtopicDermatitis</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>311</xmin>
+			<ymin>222</ymin>
+			<xmax>355</xmax>
+			<ymax>273</ymax>
+		</bndbox>
+	</object>
+</annotation>

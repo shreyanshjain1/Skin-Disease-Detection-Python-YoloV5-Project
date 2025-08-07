@@ -1,0 +1,38 @@
+<annotation>
+	<folder>Warts</folder>
+	<filename>W (9).jpg</filename>
+	<path>C:\Users\Matt\Documents\LabelImg\Warts\W (9).jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>233</width>
+		<height>232</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>wart</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>114</xmin>
+			<ymin>33</ymin>
+			<xmax>144</xmax>
+			<ymax>60</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>wart</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>41</xmin>
+			<ymin>174</ymin>
+			<xmax>89</xmax>
+			<ymax>211</ymax>
+		</bndbox>
+	</object>
+</annotation>

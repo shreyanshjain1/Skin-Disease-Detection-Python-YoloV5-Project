@@ -1,0 +1,38 @@
+<annotation>
+	<folder>Psoriasis</folder>
+	<filename>PS (16).JPG</filename>
+	<path>C:\Users\megsa\Downloads\Psoriasis\PS (16).JPG</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>360</width>
+		<height>360</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Psoriasis</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>2</xmin>
+			<ymin>62</ymin>
+			<xmax>242</xmax>
+			<ymax>295</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>Psoriasis</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>241</xmin>
+			<ymin>190</ymin>
+			<xmax>358</xmax>
+			<ymax>272</ymax>
+		</bndbox>
+	</object>
+</annotation>
